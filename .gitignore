@@ -1,0 +1,18 @@
+# Credentials and secrets
+.env
+*.json (if containing API keys)
+
+# Python virtual environments
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Local Vector Databases & Data
+chroma_db/
+faiss_index/
+data/
+*.db
+*.csv
+*.pdf
