@@ -1,4 +1,4 @@
-# Credentials and secrets
+
 .env
 *.json (if containing API keys)
 
@@ -16,3 +16,4 @@ data/
 *.db
 *.csv
 *.pdf
+
